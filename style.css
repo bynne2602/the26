@@ -1,0 +1,42 @@
+/*
+Theme Name: The 26 Creative
+Theme URI: https://the26creative.com
+Author: The 26 Creative Team
+Author URI: https://the26creative.com
+Description: A high-performance Headless React frontend for WordPress.
+Version: 1.0.0
+License: MIT
+Text Domain: the26creative
+*/
+
+/* Global Resets & Typography */
+body {
+  background-color: #050505;
+  color: #ffffff;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility: Hide Scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Brand Selection Color */
+::selection {
+  background-color: #E53935;
+  color: white;
+}
+
+/* Smooth Scrolling for anchor links */
+html {
+  scroll-behavior: smooth !important;
+}
